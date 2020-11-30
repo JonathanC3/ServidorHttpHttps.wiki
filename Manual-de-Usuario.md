@@ -26,3 +26,8 @@ De ahí se elige cual página web quiere visitar y estas tienen su respecto CSS 
 
 ### Mientras que la tercera cuenta con una explicación de https
 
+![imagen4](https://user-images.githubusercontent.com/37557466/100565165-94e66400-3288-11eb-9cdc-8c19f8703b04.PNG)
+
+### si se elige una página o archivo que no existe despliega esto
+
+![imagen5](https://user-images.githubusercontent.com/37557466/100565376-16d68d00-3289-11eb-811a-94c80e7c509f.PNG)
