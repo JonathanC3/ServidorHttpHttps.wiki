@@ -10,3 +10,7 @@ Click derecho sobre la el archivo ServidorHttp.java y run, que le mostrará lo s
 
 Esto significa que el servidor Http está funcionando correctamente.
 
+### A continuación se procede a probar su funcionamiento en el navegador
+En primer lugar, dada esta implementación, se procede a escribir en el navegador:
+http://localhost:8000
+Esta url le desplegará lo siguiente:
