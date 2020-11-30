@@ -17,3 +17,5 @@ Esta url le desplegará lo siguiente:
 
 
 ![Imagen2](https://user-images.githubusercontent.com/37557466/100564859-c27edd80-3287-11eb-879e-4d62e85b30b8.PNG)
+
+De ahí se elige cual página web quiere visitar y estas tienen su respecto CSS e imágenes.
