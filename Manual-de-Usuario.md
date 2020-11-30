@@ -19,3 +19,10 @@ Esta url le desplegará lo siguiente:
 ![Imagen2](https://user-images.githubusercontent.com/37557466/100564859-c27edd80-3287-11eb-879e-4d62e85b30b8.PNG)
 
 De ahí se elige cual página web quiere visitar y estas tienen su respecto CSS e imágenes.
+
+### La segunda página tiene una pequeña explicación acerca de http
+
+![image](https://user-images.githubusercontent.com/37557466/100564963-04a81f00-3288-11eb-896e-e9cd6af17b2b.png)
+
+### Mientras que la tercera cuenta con una explicación de https
+
