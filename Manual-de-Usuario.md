@@ -14,3 +14,6 @@ Esto significa que el servidor Http está funcionando correctamente.
 En primer lugar, dada esta implementación, se procede a escribir en el navegador:
 http://localhost:8000
 Esta url le desplegará lo siguiente:
+
+
+![Imagen2](https://user-images.githubusercontent.com/37557466/100564859-c27edd80-3287-11eb-879e-4d62e85b30b8.PNG)
